@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Everest</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+  <style>
+    body {
+      background-color: #fdfdfd;
+      font-family: Arial, sans-serif;
+    }
+
+    /* NAVBAR */
+    .navbar {
+      background: #ffffff;
+      padding: 12px 0;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    }
+
+    .hero-section::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-color: rgba(0,0,0,0.45);
+      z-index: 1;
+    }
+
+    .hero-section .container {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+      max-width: 800px;
+    }
+
+    /* BUTTON STYLE */
+    .btn-primary {
+      background: linear-gradient(to right, #1e3c72, #2a5298);
+      border: none;
+      padding: 12px 25px;
+      font-size: 1.1rem;
+      border-radius: 8px;
+      transition: all 0.25s ease;
+    }
+
+    .btn-primary:hover {
+      transform: scale(1.05);
+      background: linear-gradient(to right, #2a5298, #1e3c72);
+    }
+
+    /* PRODUCT CARDS */
+    .card {
+      border: none;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      transition: all 0.3s ease;
+      overflow: hidden;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    }
+
+    .card img {
+      height: 300px;
+      object-fit: cover;
+      width: 100%;
+    }
+
+    .card-body {
+      background: #ffffff;
+      padding: 25px;
+    }
+
+    .card-title {
+      font-weight: 800;
+      color: #000000;
+    }
+
+    .card-text {
+      color: #555;
+      font-size: 0.95rem;
+      margin-bottom: 20px;
+    }
+
+    .dog-essentials {
+    padding: 60px 0;
+    max-width: 1300px;
+    margin: auto;
+}
+
+.section-title {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+
+/* Paws Collection */
+.dog-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.dog-card {
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.dog-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.dog-text {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    padding: 20px;
+    background: linear-gradient(transparent, rgba(0,0,0,0.7));
+    color: white;
+}
+
+.dog-card:hover {
+    transform: scale(1.03);
+}
+
+.dog-card:hover img {
+    filter: brightness(0.8);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .dog-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .dog-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Limited Edition – Nike-Style Big Cards */
+.dog-essentials {
+    padding: 60px 0;
+    max-width: 1400px;
+    margin: auto;
+}
+
+.section-title {
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 40px;
+}
+
+.dog-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.dog-card {
+    position: relative;
+    height: 380px; /* Bigger height like Nike */
+    border-radius: 25px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.dog-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: 0.3s ease;
+}
+
+.dog-text {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    padding: 30px;
+    background: linear-gradient(transparent, rgba(0,0,0,0.8));
+    color: white;
+}
+
+.dog-text h3 {
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.dog-text p {
+    font-size: 18px;
+}
+
+.dog-card:hover {
+    transform: scale(1.02);
+}
+
+.dog-card:hover img {
+    filter: brightness(0.75);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .dog-grid {
+        grid-template-columns: 1fr;
+    }
+    .dog-card {
+        height: 300px;
+    }
+}
+
+    /* Shop by Icons */
+.shop-icons-section {
+  padding: 40px 0;
+}
+
+.shop-icons-title {
+  font-weight: 700;
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+}
+
+/* Horizontal scroll container */
+.shop-icons-scroll {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding-bottom: 10px;
+}
+
+/* Hide scrollbar */
+.shop-icons-scroll::-webkit-scrollbar {
+  height: 8px;
+}
+.shop-icons-scroll::-webkit-scrollbar-thumb {
+  background: rgba(0,0,0,0.15);
+  border-radius: 10px;
+}
+
+/* Product card */
+.icon-card {
+  min-width: 220px;
+  background: #ffffff;
+  border-radius: 15px;
+  padding: 15px;
+  text-align: center;
+  flex-shrink: 0;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+/* Product image */
+.icon-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: contain;
+  margin-bottom: 10px;
+}
+
+/* Product name */
+.icon-card h5 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+    footer {
+      background: #1e1e1e;
+      color: #ffffff;
+      padding: 15px;
+      margin-top: 60px;
+    }
+  </style>
+
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-light fixed-top">
+  <div class="container">
+
+    <!-- Logo -->
+    <a class="navbar-brand fw-bold" href="index.html">
+      <img src="LOGO.png" alt="Everest Logo" width="155">
+    </a>
+
+    <!-- Mobile Toggle -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" 
+      data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Nav Links + Search -->
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto me-3">
+        <li class="nav-item"><a class="nav-link fw-bold" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link fw-bold" href="products.html">Products</a></li>
+        <li class="nav-item"><a class="nav-link fw-bold" href="contact.html">Contact</a></li>
+        <li class="nav-item"><a class="nav-link fw-bold" href="about.html">About Us</a></li>
+      </ul>
+
+      <form class="d-flex align-items-center" role="search">
+
+  <!-- Search Bar -->
+  <input class="form-control me-2 rounded-pill" type="search" placeholder="Search">
+  <button class="btn btn-outline-primary rounded-pill me-3" type="submit">Search</button>
+
+  <!-- Cart Icon -->
+  <a href="#" class="text-dark fs-4 me-3">
+    <i class="bi bi-bag"></i>
+  </a>
+
+  <!-- User Icon -->
+  <a href="#" class="text-dark fs-4">
+    <i class="bi bi-person-circle"></i>
+  </a>
+
+</form>
+
+    </div>
+  </div> 
+</nav>
+
+<!-- HERO SECTION WITH SLIDESHOW -->
+<section class="hero-section position-relative">
+
+  <!-- Background Slider -->
+  <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+    
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="Slide 1.jpg" class="d-block w-100" style="height: 100vh; object-fit: cover;">
+      </div>
+      <div class="carousel-item">
+        <img src="Slide 2.jpg" class="d-block w-100" style="height: 100vh; object-fit: cover;">
+      </div>
+      <div class="carousel-item">
+        <img src="Slide 3.jpg" class="d-block w-100" style="height: 100vh; object-fit: cover;">
+      </div>
+    </div>
+
+    <!-- Manual Controls -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+
+    <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+  </div>
+
+  <!-- Dark Overlay -->
+  <div style="position:absolute; inset:0; background:rgba(0,0,0,0.45); z-index:1;"></div>
+
+  <!-- Hero Text -->
+  <div class="container text-center text-white position-absolute top-50 start-50 translate-middle" style="z-index: 2;">
+    <h1 class="display-4 fw-bold">Highest Peak of Quality.</h1>
+    <p class="lead mb-4">
+      Built for adventure, comfort, and performance — wherever your journey takes you.
+    </p>
+    <a href="products.html" class="btn btn-primary btn-lg">Shop Now</a>
+  </div>
+
+</section>
+
+<!-- Featured -->
+<section class="py-5">
+  <div class="container">
+    <h2 class="text-center fw-bold mb-5">Featured</h2>
+
+    <div class="row g-4">
+
+      <!-- Product 1 -->
+      <div class="col-md-4">
+        <div class="card h-100 text-center">
+          <img src="Featured 1.jpg" class="card-img-top" alt="Trail Essentials">
+          <div class="card-body">
+            <h5 class="card-title">Trail Essentials</h5>
+            <p class="card-text">Gear you can rely on — from camp tools to adventure must-haves, built for any expedition.</p>
+            <a href="#" class="btn btn-primary">Buy Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="col-md-4">
+        <div class="card h-100 text-center">
+          <img src="Featured 2.jpg" class="card-img-top" alt="Summit Apparel">
+          <div class="card-body">
+            <h5 class="card-title">Summit Apparel</h5>
+            <p class="card-text">Durable, weather-ready clothing designed for comfort and protection in every environment.</p>
+            <a href="#" class="btn btn-primary">Buy Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="col-md-4">
+        <div class="card h-100 text-center">
+          <img src="Featured 3.jpg" class="card-img-top" alt="EverStep Footwear">
+          <div class="card-body">
+            <h5 class="card-title">EverStep Footwear</h5>
+            <p class="card-text">Conquer every trail with comfort, grip, and unstoppable confidence.</p>
+            <a href="#" class="btn btn-primary">Buy Now</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Limited Edition -->
+<section class="dog-essentials">
+    <h2 class="section-title">Everest Paws Collection</h2>
+
+    <div class="dog-grid">
+
+        <!-- Card 1 -->
+        <div class="dog-card">
+            <img src="Limited 1.jpg" alt="Harness">
+            <div class="dog-text">
+                <h3>Harness</h3>
+                <p>Maximum security for your canine companion. This gear offers a fully adjustable fit and is built with dog-proof durability to endure the longest hiking and field adventures.</p>
+            </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="dog-card">
+            <img src="Limited 2.jpg" alt="Pet Water Bottle">
+            <div class="dog-text">
+                <h3>Pet Water Bottle</h3>
+                <p>Effortless, instant hydration for your pup on the go. Ultra-lightweight and leak-proof, this accessory ensures your dog can drink cleanly and quickly, anywhere.</p>
+            </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="dog-card">
+            <img src="Limited 3.jpg" alt="Bootsies">
+            <div class="dog-text">
+                <h3>Bootsies</h3>
+                <p>Reliable paw protection for your dog's sensitive feet. Shields against sharp rocks, snow, and rough terrain, complete with an anti-slip sole for confident, stable movement.</p>
+            </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="dog-card">
+            <img src="Limited 4.jpg" alt="LED Safety Collar">
+            <div class="dog-text">
+                <h3>Pet Sweater</h3>
+                <p>Keeps your dog cozy and safe. Constructed with premium thermal materials to lock in warmth, providing a secure and comfortable retreat during every journey.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- Shop by Icons-->
+<section class="shop-icons-section container"> 
+  <h2 class="shop-icons-title">Shop by Icons</h2>
+
+  <div class="shop-icons-scroll">
+
+    <div class="icon-card">
+      <img src="Shoe 1.png" alt="Shoe 1">
+      <h5>Trail Hiking Shoe</h5>
+    </div>
+
+    <div class="icon-card">
+      <img src="Shoe 2.png" alt="Shoe 2">
+      <h5>All-Terrain Boot</h5>
+    </div>
+
+    <div class="icon-card">
+      <img src="Shoe 3.png" alt="Shoe 3">
+      <h5>Waterproof Hiker</h5>
+    </div>
+
+    <div class="icon-card">
+      <img src="Shoe 4.png" alt="Shoe 4">
+      <h5>Lightweight Trekker</h5>
+    </div>
+
+    <div class="icon-card">
+      <img src="Shoe 5.png" alt="Shoe 5">
+      <h5>Supportive Mid-Cut</h5>
+    </div>
+
+    <div class="icon-card">
+      <img src="Shoe 6.png" alt="Shoe 6">
+      <h5>Rugged Trail Pro</h5>
+    </div>
+
+  </div>
+</section>
+
+<footer class="text-center py-4" style="background-color: #1a1a1a; color: white;">
+
+  <!-- Social Icons -->
+  <div class="mb-3">
+    <a href="#" class="text-white fs-4 me-3"><i class="bi bi-facebook"></i></a>
+    <a href="#" class="text-white fs-4 me-3"><i class="bi bi-instagram"></i></a>
+    <a href="#" class="text-white fs-4 me-3"><i class="bi bi-envelope-fill"></i></a>
+    <a href="#" class="text-white fs-4"><i class="bi bi-tiktok"></i></a>
+  </div>
+
+  <!-- Copyright -->
+  <p class="mb-0">© 2025 Everest. All rights reserved.</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

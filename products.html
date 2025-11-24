@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Everest | Products</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+      <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+    <style>
+        body {
+            background: #FAFAFA;
+        }
+        .product-card img {
+            width: 100%;
+            border-radius: 12px;
+            object-fit: cover;
+            height: 220px;
+        }
+        .product-card {
+            background: #fff;
+            border-radius: 15px;
+            padding: 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.07);
+            transition: 0.3s;
+            height: 100%;
+        }
+        .product-card:hover {
+            transform: translateY(-5px);
+        }
+        .section-title {
+            font-size: 32px;
+            font-weight: 700;
+            color: #2C3E50;
+            margin-bottom: 25px;
+        }
+        footer {
+            background: #1a1a1a;
+            color: white;
+            padding: 25px 0;
+            margin-top: 60px;
+        }
+        .icon-card {
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            transition: .3s;
+        }
+        .icon-card:hover {
+            transform: translateY(-6px);
+        }
+        .icon-card i {
+            font-size: 40px;
+            margin-bottom: 10px;
+            color: #2C3E50;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-light fixed-top bg-white shadow-sm">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">
+            <img src="LOGO.png" alt="Everest Logo" width="155">
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto me-3">
+                <li class="nav-item"><a class="nav-link fw-bold" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link fw-bold active" href="products.html">Products</a></li>
+                <li class="nav-item"><a class="nav-link fw-bold" href="contact.html">Contact</a></li>
+                <li class="nav-item"><a class="nav-link fw-bold" href="about.html">About Us</a></li>
+            </ul>
+
+            <form class="d-flex align-items-center">
+                <input class="form-control me-2 rounded-pill" type="search" placeholder="Search">
+                <button class="btn btn-outline-primary rounded-pill me-3" type="submit">Search</button>
+                <a href="#" class="text-dark fs-4 me-3"><i class="bi bi-bag"></i></a>
+                <a href="#" class="text-dark fs-4"><i class="bi bi-person-circle"></i></a>
+            </form>
+        </div>
+    </div>
+</nav>
+
+<!-- SPACING FOR FIXED NAVBAR -->
+<div style="height:90px;"></div>
+
+<div class="container">
+
+    <!-- SHOP BY ICONS -->
+    <h2 class="section-title">Shop by Category</h2>
+
+    <div class="row g-4 mb-5">
+        <div class="col-md-3">
+            <div class="icon-card">
+                <i class="bi bi-signpost-split"></i>
+                <h5 class="fw-bold mt-2">Hiking Footwear</h5>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="icon-card">
+                <i class="bi bi-universal-access"></i>
+                <h5 class="fw-bold mt-2">Apparel & Layers</h5>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="icon-card">
+                <i class="bi bi-bag"></i>
+                <h5 class="fw-bold mt-2">Backpacks & Bags</h5>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="icon-card">
+                <i class="bi bi-suit-heart"></i>
+                <h5 class="fw-bold mt-2">Dog Gear</h5>
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <!-- HIKING ESSENTIALS -->
+    <h2 class="section-title">Hiking Essentials</h2>
+    <div class="row g-4 mb-4">
+
+        <!-- Item 1 -->
+        <div class="col-md-4">
+            <div class="product-card">
+                <img src="Product 1.png" alt="The Summit 40L Pack">
+                <h5 class="fw-bold mt-3">The Summit 40L Pack</h5>
+                <p>Durable, water-resistant hiking backpack with hydration sleeve.</p>
+                <p class="fw-bold">₱4,500</p>
+            </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="col-md-4">
+            <div class="product-card">
+                <img src="NR-2.jpg" alt="TrailFinder Headlamp">
+                <h5 class="fw-bold mt-3">TrailFinder Headlamp</h5>
+                <p>600 lumens, rechargeable battery, perfect for early or late hikes.</p>
+                <p class="fw-bold">₱1,850</p>
+            </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="col-md-4">
+            <div class="product-card">
+                <img src="Dry Bag.jpg" alt="All-Weather Dry Bag Set">
+                <h5 class="fw-bold mt-3">All-Weather Dry Bag Set</h5>
+                <p>Set of 3 waterproof bags (5L, 10L, 20L) to protect valuables.</p>
+                <p class="fw-bold">₱1,200</p>
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <!-- SUMMIT APPAREL -->
+    <h2 class="section-title">Summit Apparel</h2>
+    <div class="row g-4 mb-4">
+
+        <div class="col-md-4">
+            <div class="product-card">
+                <img src="SA 1.png" alt="Apex Rain Shell">
+                <h5 class="fw-bold mt-3">Apex Rain Shell</h5>
+                <p>Lightweight waterproof jacket, packable and breathable.</p>
+                <p class="fw-bold">₱6,800</p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="product-card">
+                <img src="SA 2.png" alt="ThermaBase Layer Top">
+                <h5 class="fw-bold mt-3">ThermaBase Layer Top</h5>
+                <p>Quick-drying base layer designed for warmth and comfort.</p>
+                <p class="fw-bold">₱1,600</p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="product-card">
+                <img src="SA 3.png" alt="Trekker Pants">
+                <h5 class="fw-bold mt-3">Trekker Pants</h5>
+                <p>Durable hiking pants for fashion and comfort.</p>
+                <p class="fw-bold">₱2,500</p>
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <!-- EVERSTEP FOOTWEAR -->
+    <h2 class="section-title">EverStep Footwear</h2>
+    <div class="row g-4 mb-4">
+
+        <div class="col-md-4">
+            <div class="product-card">
+                <img src="Shoe 1.png" alt="Trail Hiking Shoe">
+                <h5 class="fw-bold mt-3">Trail Hiking Shoe</h5>
+                <p>Waterproof leather boot with superior ankle support.</p>
+                <p class="fw-bold">₱5,999</p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="product-card">
+                <img src="Shoe 3.png" alt="Waterproof Hiker">
+                <h5 class="fw-bold mt-3">Waterproof Hiker</h5>
+                <p>Lightweight and cushioned shoe built for water and stability.</p>
+                <p class="fw-bold">₱3,800</p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="product-card">
+                <img src="Socks.png" alt="QuickDry Hiking Socks">
+                <h5 class="fw-bold mt-3">QuickDry Hiking Socks (3-Pack)</h5>
+                <p>Merino wool socks designed to prevent blisters and wick moisture.</p>
+                <p class="fw-bold">₱500</p>
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <!-- PAWS COLLECTION -->
+    <h2 class="section-title">Everest Paws Collection</h2>
+    <div class="row g-4 mb-4">
+
+        <div class="col-md-4">
+            <div class="product-card">
+                <img src="Limited 3.jpg" alt="Alpine Paw Protectors">
+                <h5 class="fw-bold mt-3">Alpine Paw Protectors</h5>
+                <p>Waterproof paw boots with anti-slip rugged soles.</p>
+                <p class="fw-bold">₱1,500</p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="product-card">
+                <img src="Limited 1.jpg" alt="Trail Companion Harness">
+                <h5 class="fw-bold mt-3">Trail Companion Harness</h5>
+                <p>Padded adjustable no-pull harness with reinforced handle.</p>
+                <p class="fw-bold">₱1,950</p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="product-card">
+                <img src="Limited 4.jpg" alt="Explorer Dog Jacket">
+                <h5 class="fw-bold mt-3">Explorer Dog Jacket</h5>
+                <p>Insulated and water-resistant jacket with reflective trim.</p>
+                <p class="fw-bold">₱2,200</p>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+
+
+<!-- FOOTER -->
+<footer class="text-center">
+    <div class="mb-3">
+        <a href="#" class="text-white fs-4 me-3"><i class="bi bi-facebook"></i></a>
+        <a href="#" class="text-white fs-4 me-3"><i class="bi bi-instagram"></i></a>
+        <a href="#" class="text-white fs-4 me-3"><i class="bi bi-envelope-fill"></i></a>
+        <a href="#" class="text-white fs-4"><i class="bi bi-tiktok"></i></a>
+    </div>
+    <p class="mb-0">© 2025 Everest. All rights reserved.</p>
+</footer>
+
+
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

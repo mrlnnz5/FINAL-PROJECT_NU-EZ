@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us - Everest</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet" />
+
+  <style>
+    body {
+      background-color: #FAFAFA;
+      padding-top: 100px;
+    }
+    .contact-section {
+      padding: 40px 20px 80px;
+    }
+    .contact-title {
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: #db0000;
+      text-align: center;
+      margin-bottom: 30px;
+    }
+    .contact-subtitle {
+      font-size: 1.1rem;
+      color: #333;
+      text-align: center;
+      max-width: 700px;
+      margin: 0 auto 40px;
+    }
+    footer {
+      background-color: #1a1a1a;
+      color: white;
+      padding: 30px 0;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-light fixed-top bg-white shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">
+        <img src="LOGO.png" alt="Everest Logo" width="155">
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto me-3">
+          <li class="nav-item"><a class="nav-link fw-bold" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link fw-bold" href="products.html">Products</a></li>
+          <li class="nav-item"><a class="nav-link fw-bold active" href="contact.html">Contact</a></li>
+          <li class="nav-item"><a class="nav-link fw-bold" href="about.html">About Us</a></li>
+        </ul>
+
+        <form class="d-flex align-items-center">
+          <input class="form-control me-2 rounded-pill" type="search" placeholder="Search">
+          <button class="btn btn-outline-primary rounded-pill me-3" type="submit">Search</button>
+          <a href="#" class="text-dark fs-4 me-3"><i class="bi bi-bag"></i></a>
+          <a href="#" class="text-dark fs-4"><i class="bi bi-person-circle"></i></a>
+        </form>
+      </div>
+    </div>
+  </nav>
+
+
+  <!-- CONTACT SECTION -->
+  <section class="contact-section container">
+    <h1 class="contact-title">Ready for Assistance?</h1>
+    <p class="contact-subtitle">
+      Need help with an order, have a question about gear performance, or just want to talk trails?
+      The Everest team is here to help you reach your solution quickly.
+    </p>
+
+    <!-- Contact Form -->
+    <div class="row justify-content-center">
+      <div class="col-lg-8">
+        <div class="card p-4 shadow-sm border-0 rounded-4">
+          <h4 class="fw-bold mb-3">Send Us a Message</h4>
+          <p class="text-muted">Fastest response — within 24 hours on business days.</p>
+
+          <form>
+            <div class="mb-3">
+              <label class="form-label fw-semibold">Full Name</label>
+              <input type="text" class="form-control" placeholder="John Smith" required>
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label fw-semibold">Email Address</label>
+              <input type="email" class="form-control" placeholder="john.smith@email.com" required>
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label fw-semibold">Inquiry Type</label>
+              <select class="form-select" required>
+                <option selected disabled>Select Inquiry Type</option>
+                <option>Order / Shipping Question</option>
+                <option>Product Info (Gear / Apparel)</option>
+                <option>Paws Collection Inquiry</option>
+                <option>Warranty / Return Request</option>
+                <option>General</option>
+              </select>
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label fw-semibold">Message</label>
+              <textarea class="form-control" rows="5" placeholder="Please provide detailed information..." required></textarea>
+            </div>
+
+            <button class="btn btn-primary w-100 py-2 rounded-pill fw-bold">Submit</button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- Quick Resources -->
+    <div class="mt-5">
+      <h4 class="fw-bold mb-3">Quick Resources & Direct Support</h4>
+      <p>If you need immediate answers or support for something specific, here are your best options:</p>
+
+      <ul>
+        <li><strong>Self-Service FAQ:</strong> Visit our FAQ page for instant answers about shipping, returns, and warranties.</li>
+        <li><strong>Order & Warranty Support:</strong> Email our support specialists at <a href="mailto:support@everestgear.com">support@everestgear.com</a></li>
+        <li><strong>Business Inquiries (Partnerships, Media):</strong> Email us at <a href="mailto:partnerships@everestgear.com">partnerships@everestgear.com</a></li>
+      </ul>
+    </div>
+
+
+    <!-- Social Media -->
+    <div class="text-center mt-5">
+      <h4 class="fw-bold mb-3">Follow the Adventure</h4>
+      <p>Join our community and share your summits!</p>
+      <div class="fs-3">
+        <a href="#" class="text-dark me-3"><i class="bi bi-instagram"></i></a>
+        <a href="#" class="text-dark me-3"><i class="bi bi-facebook"></i></a>
+        <a href="#" class="text-dark"><i class="bi bi-globe"></i></a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- FOOTER -->
+  <footer class="text-center">
+    <div class="mb-3">
+      <a href="#" class="text-white fs-4 me-3"><i class="bi bi-facebook"></i></a>
+      <a href="#" class="text-white fs-4 me-3"><i class="bi bi-instagram"></i></a>
+      <a href="#" class="text-white fs-4 me-3"><i class="bi bi-envelope-fill"></i></a>
+      <a href="#" class="text-white fs-4"><i class="bi bi-tiktok"></i></a>
+    </div>
+    <p class="mb-0">© 2025 Everest. All rights reserved.</p>
+  </footer>
+
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
